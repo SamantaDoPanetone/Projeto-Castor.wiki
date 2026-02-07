@@ -33,7 +33,9 @@
 
 # GIT
 
-[https://www.youtube.com/watch?v=ts-H3W1uLMM](https://www.youtube.com/watch?v=ts-H3W1uLMM)
+[https://www.youtube.com/watch?v=ts-H3W1uLMM](https://www.youtube.com/watch?v=ts-H3W1uLMM)  
+
+[https://youtu.be/LtdE9M8x2TQ](https://youtu.be/LtdE9M8x2TQ
 
 # WSL e WSL2
 **Usar linux dentro do Windows 10 ou 11**  
