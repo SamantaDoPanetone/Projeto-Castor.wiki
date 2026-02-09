@@ -1,75 +1,68 @@
-# Template de Caso de Uso – BDD
-`Nota: Após criar um cenário real, remover esse template`
+# Gerenciar categorias
+**Como** usuário do backoffice  
+**Quero** cadastrar, editar e visualizar categorias  
+**Para** organizar os produtos do restaurante  
 
-# Identificação
-**Funcionalidade:** `Nome da Funcionalidade`  
-**Descrição:**  
-`Breve descrição do comportamento esperado do sistema do ponto de vista do usuário.`  
-  
-**Ator(es):**  
-* `Ex: Garçom, Caixa, Cliente, sistema`  
-  
-**Objetivo:**  
-* `O que o ator deseja alcançar`  
+## Cenário 01 - Listar categorias cadastradas
+**Dado** que existem categorias cadastradas no sistema  
+**Quando** o usuário acessar a tela de categorias  
+**Então** o sistema deve exibir a lista de categorias  
+**E** cada categoria deve exibir seu nome  
+**E** a descrição deve ser exibida quando existir  
 
-## Funcionalidade
-**Funcionalidade: nome da funcionalidade**  
-**Como** ator  
-**Quero** objetivo  
-**Para** valor do negócio  
+## Cenário 02 - Cadastrar uma nova categoria
+**Dado** que o usuário está na tela de categorias  
+**Quando** o usuário informar o nome  
+**E** informar a descrição  
+**E** confirmar o cadastro  
+**Então** a categoria deve ser salva com sucesso  
+**E** a categoria deve aparecer na lista de categorias  
 
-## Cenários
+## Cenário 03 - Cadastrar categoria sem descrição
+**Dado** que o usuário está na tela de categorias  
+**Quando** o usuário informar o nome  
+**E** não informar a descrição  
+**E** confirmar o cadastro  
+**Então** a categoria deve ser salva com sucesso  
+**E** a descrição deve ser considerada vazia  
 
-### Cenário 1 - Fluxo principal
-
-**Cenário: Descrição curta do cenário**  
-**Dado** contexto inicial  
-**E** contexto adicional  
-**Quando** ação executada  
-**E** ação complementar  
-**Então** resultado esperado  
-**E** resultado adicional esperado  
-
-### Cenário 2 - Fluxo alternativo
-
-**Cenário: Descrição do fluxo alternativo**  
-**Dado** contexto  
-**Quando** ação  
-**Então** resultado alternativo esperado  
-
-### Cenário 3 – Erro ou exceção
-
-**Cenário: Descrição do erro**  
-**Dado** contexto inválido ou limite  
-**Quando** ação  
-**Então** erro ou rejeição esperada  
+## Cenário 04 - Impedir cadastro de categoria sem nome
+**Dado** que o usuário está na tela de categorias  
+**Quando** o usuário não informar o nome da categoria  
+**E** confirmar o cadastro  
+**Então** o sistema deve impedir o salvamento  
+**E** deve exibir uma mensagem informando que o nome é obrigatório  
 
 
-### Regras de Negócio (opcional)
+## Cenário 05 - Editar categoria existente
+**Dado** que existe uma categoria cadastrada
+**Quando** o usuário editar a categoria
+**E** alterar a descrição
+**E** confirmar a alteração
+**Então** a categoria deve ser atualizada com sucesso
+**E** a nova descrição deve ser exibida na lista
 
-**Regra: Descrição da regra de negócio**  
-**Cenário: Validação da regra**  
-**Dado** contexto  
-**Quando** ação  
-**Então** regra deve ser aplicada  
+## Cenário 06 - Cancelar cadastro ou edição
+**Dado** que o usuário iniciou o cadastro ou edição de uma categoria
+**Quando** o usuário cancelar a operação
+**En**tão nenhuma alteração deve ser salva
+**E** o sistema deve retornar à lista de categorias
 
-# Abaixo um exemplo simples de fluxo
+## Regra 01 - Nome da categoria é obrigatório
+A categoria deve possuir um nome válido para ser salva
 
-**Funcionalidade: Abrir Comanda (Tab)**  
-**Como** garçom  
-**Quero** abrir uma comanda para uma mesa  
-**Para** que os clientes possam realizar pedidos  
+## Campos
+|Nome do campo|Tipo|Observação|
+|-------------|----|----------|
+|name|String|Campo é obrigatório|
+|description|String||
 
-**Cenário 1: Abrir comanda para mesa disponível**  
-**Dado** que a mesa 10 está disponível  
-**E** que não existe comanda aberta para a mesa 10  
-**Quando** o garçom abrir uma nova comanda  
-**Então** uma nova comanda deve ser criada com status ABERTA  
-**E** a comanda deve ser associada à mesa 10  
 
-**Cenário 2: Impedir abertura de comanda duplicada**  
-**Dado** que a mesa 10 já possui uma comanda aberta  
-**Quando** o garçom tentar abrir uma nova comanda  
-**Então** o sistema deve impedir a operação  
-**E** uma mensagem de erro deve ser exibida  
+
+
+
+
+
+
+
 
