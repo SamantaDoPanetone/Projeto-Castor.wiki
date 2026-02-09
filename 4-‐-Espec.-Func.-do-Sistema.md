@@ -55,7 +55,7 @@ A categoria deve possuir um nome válido para ser salva
 |Nome do campo|Tipo|Observação|
 |-------------|----|----------|
 |name|String|Campo é obrigatório|
-|description|String||
+|description|String|n/a|
 
 
 
