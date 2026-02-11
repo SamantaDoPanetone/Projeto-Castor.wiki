@@ -17,7 +17,9 @@
 # Spring Boot + Thymeleaf + Bootstrap (bootstrap básico)
 
 [https://www.youtube.com/watch?v=arEf4OXsUXI](https://www.youtube.com/watch?v=arEf4OXsUXI)
-### Documentação oficial Spring Boot (Thymeleaf)
+
+**Documentação oficial Spring Boot (Thymeleaf)**  
+
 [https://www.thymeleaf.org/doc/articles/layouts.html](https://www.thymeleaf.org/doc/articles/layouts.html)
 
 # PostgreSQL (playlist) (playlist longo)
