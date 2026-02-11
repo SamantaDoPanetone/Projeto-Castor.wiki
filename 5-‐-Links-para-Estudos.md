@@ -17,6 +17,8 @@
 # Spring Boot + Thymeleaf + Bootstrap (bootstrap básico)
 
 [https://www.youtube.com/watch?v=arEf4OXsUXI](https://www.youtube.com/watch?v=arEf4OXsUXI)
+### Documentação oficial Spring Boot (Thymeleaf)
+[https://www.thymeleaf.org/doc/articles/layouts.html](https://www.thymeleaf.org/doc/articles/layouts.html)
 
 # PostgreSQL (playlist) (playlist longo)
 **Pode ver até a aula 24 como base, mas se preferir, veja todas as 35 aulas)**
@@ -35,7 +37,7 @@
 
 [https://www.youtube.com/watch?v=ts-H3W1uLMM](https://www.youtube.com/watch?v=ts-H3W1uLMM)  
 
-[https://youtu.be/LtdE9M8x2TQ](https://youtu.be/LtdE9M8x2TQ
+[https://youtu.be/LtdE9M8x2TQ](https://youtu.be/LtdE9M8x2TQ)
 
 # WSL e WSL2
 **Usar linux dentro do Windows 10 ou 11**  
