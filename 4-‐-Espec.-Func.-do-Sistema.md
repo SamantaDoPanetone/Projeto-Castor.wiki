@@ -56,6 +56,9 @@ A categoria deve possuir um nome válido para ser salva
 |-------------|----|----------|
 |name|String|Campo é obrigatório|
 |description|String|n/a|
+|active|Boolean|Campo que indica se é uma categoria ativada ou desativada|
+|createdAt|LocalDateTime|Campo com data de criação|
+|updatedAt|LocalDateTime|Campo com data de atualização|
 
 
 
