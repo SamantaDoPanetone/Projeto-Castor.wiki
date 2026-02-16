@@ -76,6 +76,10 @@ Oracle
 
 [https://www.oracle.com/java/technologies/javase/jdk17-0-13-later-archive-downloads.html](https://www.oracle.com/java/technologies/javase/jdk17-0-13-later-archive-downloads.html)
 
+Convenções Java
+
+[https://leonardohenrique.tech/convencoes-de-codigo-em-java/](https://leonardohenrique.tech/convencoes-de-codigo-em-java/)
+
 ## PostgreSQL
 
 [https://www.enterprisedb.com/downloads/postgres-postgresql-downloads](https://www.enterprisedb.com/downloads/postgres-postgresql-downloads)
